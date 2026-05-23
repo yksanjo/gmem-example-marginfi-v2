@@ -1,0 +1,18 @@
+{
+  "name": "gmem-example-marginfi-v2",
+  "version": "0.1.0",
+  "description": "Worked example: gmem project memory built from Marginfi v2 (real public Anchor IDL).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-memory.mjs",
+    "recall": "node recall.mjs"
+  },
+  "dependencies": {
+    "@yksanjo/gmem": "^1.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

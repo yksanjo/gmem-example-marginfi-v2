@@ -1,0 +1,16 @@
+[toolchain]
+anchor_version = "0.29.0"
+solana_version = "1.18.0"
+
+# Marginfi v2 ships the same program ID across all clusters.
+# Mainnet program ID is MFv2hWf31Z9kbCa1snEPYctwafyhdvnV7FZnsebVacA, sourced from
+# packages/marginfi-client-v2/src/config/types.ts in mrgnlabs/mrgn-ts.
+[programs.mainnet]
+marginfi = "MFv2hWf31Z9kbCa1snEPYctwafyhdvnV7FZnsebVacA"
+
+[programs.devnet]
+marginfi = "neetcne3Ctrrud7vLdt2ypMm21gZHGN2mCmqWaMVcBQ"
+
+[provider]
+cluster = "mainnet"
+wallet = "~/.config/solana/id.json"
